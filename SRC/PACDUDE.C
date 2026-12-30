@@ -173,8 +173,8 @@ timer(void)                   /* timer tick: whose move is due?            */
           plr=player(i);
           if (plr->playing == 1 && plr->pending == 0) {
                plr->ticks++;
-               if ((user[i].baud < 2401 && plr->ticks > 4)
-                || (user[i].baud > 2400 && plr->ticks > 2)) {
+               if ((usroff(i)->baud < 2401 && plr->ticks > 4)
+                || (usroff(i)->baud > 2400 && plr->ticks > 2)) {
                     chiinj(i,CYCLE);
                     plr->pending++;
                     plr->ticks=0;
