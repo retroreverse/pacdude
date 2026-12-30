@@ -27,3 +27,8 @@ python3 build.py --target utils  # support utilities only
 ```
 
 Original per-target handoff and recovery notes are preserved in `dos/`, `nt/`, `utils/`, or `docs/`.
+
+## Release Notes (Patched / Dual-Platform)
+
+See [`RELEASE_NOTES.md`](./RELEASE_NOTES.md) for the full sysop changelog, bug fixes, and DOS/NT design choices.
+- **New Worldgroup 3.x NT Port:** Added Worldgroup 3.x NT build (`PACDUDE.DLL`, 24,576 B) using portable `usroff()` and `wg3_compat.c`.
