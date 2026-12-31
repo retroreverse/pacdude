@@ -6,7 +6,7 @@ Mounts, all read-only except W:   B: Borland C++ 4.52   P: Phar Lap 286|DOS-Exte
 import os, subprocess
 from pathlib import Path
 
-WG = Path.home().joinpath('agent/dedos/research/wg200-patches')
+WG = Path(os.environ.get('RETRO_WORKSPACE', '.')) / 'research/wg200-patches'
 MOUNTS = {'b': WG / 'toolchain/BC45', 'p': WG / 'toolchain/PHAR312', 's': WG / 'work/base200/src',
           'l': WG / 'toolchain/WG20DLIB'}
 TOOLS = {'b': ['BIN/BCC.EXE', 'BIN/TLINK.EXE'],
